@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Alannur 👋
 
-<!--
-**alannurme/alannurme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder of [Nur-Lab Agency](https://nur-lab.com)** — building web applications and SaaS products since 2017, based in Tangail, Bangladesh.
 
-Here are some ideas to get you started:
+I develop practical, reliable software for businesses and ISPs, from custom web platforms to automation and support systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat&logo=codeigniter&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-02569B?style=flat)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat&logo=mikrotik&logoColor=white)
+
+## 🚀 What I Build
+
+- 🌐 Web applications and business platforms
+- ☁️ SaaS products and dashboards
+- 🛒 E-commerce systems
+- 📡 ISP management panels and MikroTik support tools
+- 🤖 AI and API automation
+- 🔐 Cybersecurity improvements and bug fixing
+
+## 🌍 Connect
+
+- Website: [nur-lab.com](https://nur-lab.com)
+- LinkedIn: [linkedin.com/in/alannurme](https://www.linkedin.com/in/alannurme/)
+- Location: Tangail, Bangladesh
