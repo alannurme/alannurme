@@ -24,7 +24,16 @@ I develop practical, reliable software for businesses and ISPs, from custom web 
 - 🤖 AI and API automation
 - 🔐 Cybersecurity improvements and bug fixing
 
-## 🌍 Connect
+## 💼 Services
+
+- Custom websites & web apps
+- Laravel e-commerce
+- SaaS / admin dashboards
+- ISP panel & MikroTik NOC support
+- AI chatbot / API automation
+- Cybersecurity & bug fixing
+
+## 📫 Contact
 
 - Website: [nur-lab.com](https://nur-lab.com)
 - LinkedIn: [linkedin.com/in/alannurme](https://www.linkedin.com/in/alannurme/)
